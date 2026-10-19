@@ -15,29 +15,38 @@ Our domain is serendipitous connections on campus. We designed two drawing table
 
 <img width="512" height="309.5" alt="image1" src="https://github.com/user-attachments/assets/f9d38153-ee42-42a4-9027-df03923c1848" />
 
-![][image2]![][image3]
+<img width="512" height="309.5" alt="image2" src="https://github.com/user-attachments/assets/9a7c3302-b59d-4dd0-bdc7-d192c5f9d45a" />
 
-![][image4]
+<img width="512" height="309.5" alt="image3" src="https://github.com/user-attachments/assets/d37aed5c-ccc9-4fa5-a79b-4ca52c6f7842" />
 
+<img width="512" height="309.5" alt="image4" src="https://github.com/user-attachments/assets/611a7518-5a1b-4cc5-a943-0a6263e7965d" />
+
+<br></br>
 **Domain Research**  
 We started with low-stakes networking through shared interests. However, inspired by the Portal project, which links strangers in different cities through live video, we shifted towards unplanned, chance encounters. Research into prior attempts shaped this direction, where Sketching with Strangers showed strangers connecting through drawing alone and Next2You used a progressive reveal to build familiarity in low-stakes stages. Our Week 5 time-space matrix drew on these ideas, and the message trail and real-time connection shaped our final design.
 
-![][image5]  
-![][image6]
+<img width="480" height="300" alt="image5" src="https://github.com/user-attachments/assets/fbd26d8f-2712-4c90-9d7a-e06780f55890" />
+
+<img width="353" height="170" alt="image6" src="https://github.com/user-attachments/assets/12bd810f-6f69-4479-a821-c83f7a0f209b" />
 
 **Preliminary Interviews**  
 We interviewed six students about their experiences with strangers, avoiding design ideas so we could understand the problem first. Participants wanted connection but lacked a reason to start it: “There just aren’t enough excuses to actually talk to people.” Overall, it seemed that students were open to connecting with strangers but lacked a meaningful platform or way to do so.
 
 **Probes**  
 To see whether students would contribute to a message board, we left a broad “Leave a message for the next person\!” sheet at the Dorothy Hill library printer from Friday to Monday, with three starter messages so it wouldn’t look empty. Students replied to these and to each other, including wishing a student “Happy Birthday”.  
-![][image7]![][image8]
+<img width="567" height="1008" alt="image7" src="https://github.com/user-attachments/assets/7d7befe1-9f5e-4934-be84-5dadcf19b3aa" />
+<img width="567" height="1008" alt="image8" src="https://github.com/user-attachments/assets/9b3fee79-5756-42e8-8bbc-c64098868394" />
 
 We then tested “Leave a secret\!” by the library microwave and “Add to the drawing\!” at Central library’s printer, each for two weeks. Secrets ranged from jokes to personal admissions, so anonymity let people share more than we expected, while the drawing sheet filled with playful images. Field observations at the microwave validated the natural waiting spot, as people noticed the sheet while waiting and rarely sought it out. It drew many responses within two days and no visible negative reactions. From these probes, it was clear students were interested in participating in a co-located message board activity, and actively engaged with one another asynchronously.  
-![][image9]![][image10]![][image11]![][image12]
+
+<img width="341" height="606.25" alt="image9" src="https://github.com/user-attachments/assets/f9269795-36f4-4066-b7ea-8f28b4e879a4" />
+<img width="341" height="606.25" alt="image10" src="https://github.com/user-attachments/assets/ef9cdf96-f7ff-4644-930a-25881626e42f" />
+<img width="341" height="606.25" alt="image11" src="https://github.com/user-attachments/assets/74a63bf7-89d1-4e84-a125-bf4cefe75e97" />
+<img width="341" height="606.25" alt="image12" src="https://github.com/user-attachments/assets/9757c896-541b-4c82-8766-2589c21f5904" />
 
 **Secondary Interviews**  
 We interviewed nine students to test the concept and coded the findings using the COMB-B model. Participants said campus habits work against casual contact, where “Everyone’s always going somewhere…on their phone, or with headphones in”, and even curious participants would only engage with something they came across, not go out of their way for. We found that shared activities consistently reduced awkwardness through a participant mentioning it is “way less awkward than if we’d just been standing around trying to make small talk”. Because shared activities felt less awkward than conversation, we turned the proposal’s voice connection into drawing together, and kept the message trail as our message board.  
-**![][image13]**
+<img width="1008" height="567" alt="image13" src="https://github.com/user-attachments/assets/d246827a-fd33-438c-b562-4c4646500cd0" />
 
 **Prototype & Testing Sessions**
 
