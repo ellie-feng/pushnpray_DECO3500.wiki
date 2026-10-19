@@ -46,7 +46,7 @@ We then tested “Leave a secret\!” by the library microwave and “Add to the
 
 **Secondary Interviews**  
 We interviewed nine students to test the concept and coded the findings using the COMB-B model. Participants said campus habits work against casual contact, where “Everyone’s always going somewhere…on their phone, or with headphones in”, and even curious participants would only engage with something they came across, not go out of their way for. We found that shared activities consistently reduced awkwardness through a participant mentioning it is “way less awkward than if we’d just been standing around trying to make small talk”. Because shared activities felt less awkward than conversation, we turned the proposal’s voice connection into drawing together, and kept the message trail as our message board.  
-<img width="1008" height="567" alt="image13" src="https://github.com/user-attachments/assets/d246827a-fd33-438c-b562-4c4646500cd0" />
+<img width="504" height="283.5" alt="image13" src="https://github.com/user-attachments/assets/d246827a-fd33-438c-b562-4c4646500cd0" />
 
 **Prototype & Testing Sessions**
 
