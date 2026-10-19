@@ -71,8 +71,8 @@ We ran 9 testing sessions in 3 stages using different prototype versions. Two pa
 | Transition into live drawing was a surprise, one participant thought the other person was prerecorded | Animation showing someone at the other tablet and a session about to begin |
 
 Real-world testing suggested the iterations worked. One participant stopped because of the colourful design and an already full board, the other while waiting for her food. Neither knew what it was straight away, but both worked it out from the existing drawings. Both found the move into live drawing clear, and she would use it again because she is “not doing anything while I’m waiting for my food”. Both wanted to know more about their partner, such as a short chat. However, with only two real-world sessions, so we cannot yet say how often live drawing would happen by chance. Next steps include a longer deployment, an opt-in short chat after each drawing and automated content screening.  
-![][image14]  
-![][image15]
+<img width="504" height="283.5" alt="image14" src="https://github.com/user-attachments/assets/4f6b15e0-5df4-4520-925c-5d253a2ce528" />
+<img width="504" height="283.5" alt="image15" src="https://github.com/user-attachments/assets/36a56564-3a76-426e-affd-77f4d241189e" />
 
 | Team Member | Contributions |
 | :---- | :---- |
