@@ -13,7 +13,7 @@ Our domain is serendipitous connections on campus. We designed two drawing table
 * The message board (co-located, asynchronous) shows a location-based prompt, such as “What’s for lunch today?”, where students draw responses and see what others have left.   
 * Live drawing (distributed, synchronous) starts if both tablets are in use at the same moment, and the two students take turns drawing a scenario on a shared canvas until a timer runs out.
 
-![alt](/Images/image1.jpeg)
+<img width="2048" height="1238" alt="image1" src="https://github.com/user-attachments/assets/f9d38153-ee42-42a4-9027-df03923c1848" />
 
 ![][image2]![][image3]
 
