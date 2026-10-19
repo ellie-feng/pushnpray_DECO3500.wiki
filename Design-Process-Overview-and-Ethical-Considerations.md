@@ -34,8 +34,8 @@ We interviewed six students about their experiences with strangers, avoiding des
 
 **Probes**  
 To see whether students would contribute to a message board, we left a broad “Leave a message for the next person\!” sheet at the Dorothy Hill library printer from Friday to Monday, with three starter messages so it wouldn’t look empty. Students replied to these and to each other, including wishing a student “Happy Birthday”.  
-<img width="567" height="1008" alt="image7" src="https://github.com/user-attachments/assets/7d7befe1-9f5e-4934-be84-5dadcf19b3aa" />
-<img width="567" height="1008" alt="image8" src="https://github.com/user-attachments/assets/9b3fee79-5756-42e8-8bbc-c64098868394" />
+<img width="341" height="606.25" alt="image7" src="https://github.com/user-attachments/assets/7d7befe1-9f5e-4934-be84-5dadcf19b3aa" />
+<img width="341" height="606.25" alt="image8" src="https://github.com/user-attachments/assets/9b3fee79-5756-42e8-8bbc-c64098868394" />
 
 We then tested “Leave a secret\!” by the library microwave and “Add to the drawing\!” at Central library’s printer, each for two weeks. Secrets ranged from jokes to personal admissions, so anonymity let people share more than we expected, while the drawing sheet filled with playful images. Field observations at the microwave validated the natural waiting spot, as people noticed the sheet while waiting and rarely sought it out. It drew many responses within two days and no visible negative reactions. From these probes, it was clear students were interested in participating in a co-located message board activity, and actively engaged with one another asynchronously.  
 
