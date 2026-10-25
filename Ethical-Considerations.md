@@ -1,4 +1,3 @@
-# Ethical Considerations 
 ## Structured using the Ethical Disclaimer canvas from Ethics for Designers (Gispen, 2017). 
 
 ### 1. The Current Situation is...
