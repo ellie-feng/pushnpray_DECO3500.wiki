@@ -45,7 +45,7 @@ During the Link-Up activity, two strangers co-create one drawing, here it is unc
 * Keeping the core features usable at the tablet without other phones, apps, or account required.
 
 
-### 5. We do not take responsibility for...
+### 6. We do not take responsibility for...
 **Which situations are outside the ethical scope of the project? Why?**
 **Which might be someone else’s responsibility?**
 * Guaranteeing no stranger will ever be rude or unkind physically during the leaving of a trail or Link-Up session. How users act in real-time cannot be pre-screened and determined. Responsibility lies in the university's security team in handling out of control physical situations and interactions. 
