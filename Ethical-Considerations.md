@@ -1,4 +1,4 @@
-## Structured using the Ethical Disclaimer canvas from Ethics for Designers (Gispen, 2017). 
+Structured using the Ethical Disclaimer canvas from Ethics for Designers (Gispen, 2017). 
 
 ### 1. The Current Situation is...
 Campus already produces small pockets of dead time such as waiting at a printer, in a kitchen queue, between classes, where students stand near strangers with no shared activity and no low-stakes reason to interact. 
