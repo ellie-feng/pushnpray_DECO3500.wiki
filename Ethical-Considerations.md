@@ -38,7 +38,7 @@ During the Link-Up activity, two strangers co-create one drawing, here it is unc
 > Action Plan: Give both participants independent, equal rights to save or delete their own copy, neither needs the other's permission. Students who have contributed to their entry in the layered drawing have the right to delete their own entry via contacting the team, even after later contributions are added.
 
 ### 5. We take responsibility for...
-** Which situations fall within the ethical scope of the project? Why? **
+**Which situations fall within the ethical scope of the project? Why?**
 * Moderating public/anonymous content before and after it is visible on the platform, and giving every user a one-tap report button and become moderators too. 
 * Making consent visible and implemented before user interaction and content produced via the tablet. 
 * Letting any contributor delete their own entry, and either 'Link-Up' participant remove their own copy and independent of the other party.
