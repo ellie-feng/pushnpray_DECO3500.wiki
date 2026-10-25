@@ -16,17 +16,18 @@ Our domain is serendipitous connections on campus. We designed two drawing table
 <img width="512" height="309.5" alt="image4" src="https://github.com/user-attachments/assets/611a7518-5a1b-4cc5-a943-0a6263e7965d" />
 
 <br></br>
-**Domain Research**  
+
+## **Domain Research**  
 We started with low-stakes networking through shared interests. However, inspired by the Portal project, which links strangers in different cities through live video, we shifted towards unplanned, chance encounters. Research into prior attempts shaped this direction, where Sketching with Strangers showed strangers connecting through drawing alone and Next2You used a progressive reveal to build familiarity in low-stakes stages. Our Week 5 time-space matrix drew on these ideas, and the message trail and real-time connection shaped our final design.
 
 <img width="480" height="300" alt="image5" src="https://github.com/user-attachments/assets/fbd26d8f-2712-4c90-9d7a-e06780f55890" />
 
 <img width="353" height="170" alt="image6" src="https://github.com/user-attachments/assets/12bd810f-6f69-4479-a821-c83f7a0f209b" />
 
-**Preliminary Interviews**  
+## **Preliminary Interviews**  
 We interviewed six students about their experiences with strangers, avoiding design ideas so we could understand the problem first. Participants wanted connection but lacked a reason to start it: “There just aren’t enough excuses to actually talk to people.” Overall, it seemed that students were open to connecting with strangers but lacked a meaningful platform or way to do so.
 
-**Probes**  
+## **Probes**  
 To see whether students would contribute to a message board, we left a broad “Leave a message for the next person\!” sheet at the Dorothy Hill library printer from Friday to Monday, with three starter messages so it wouldn’t look empty. Students replied to these and to each other, including wishing a student “Happy Birthday”.  
 <img width="341" height="606.25" alt="image7" src="https://github.com/user-attachments/assets/7d7befe1-9f5e-4934-be84-5dadcf19b3aa" />
 <img width="341" height="606.25" alt="image8" src="https://github.com/user-attachments/assets/9b3fee79-5756-42e8-8bbc-c64098868394" />
@@ -38,11 +39,11 @@ We then tested “Leave a secret\!” by the library microwave and “Add to the
 <img width="341" height="606.25" alt="image11" src="https://github.com/user-attachments/assets/74a63bf7-89d1-4e84-a125-bf4cefe75e97" />
 <img width="341" height="606.25" alt="image12" src="https://github.com/user-attachments/assets/9757c896-541b-4c82-8766-2589c21f5904" />
 
-**Secondary Interviews**  
+## **Secondary Interviews**  
 We interviewed nine students to test the concept and coded the findings using the COMB-B model. Participants said campus habits work against casual contact, where “Everyone’s always going somewhere…on their phone, or with headphones in”, and even curious participants would only engage with something they came across, not go out of their way for. We found that shared activities consistently reduced awkwardness through a participant mentioning it is “way less awkward than if we’d just been standing around trying to make small talk”. Because shared activities felt less awkward than conversation, we turned the proposal’s voice connection into drawing together, and kept the message trail as our message board.  
 <img width="504" height="283.5" alt="image13" src="https://github.com/user-attachments/assets/d246827a-fd33-438c-b562-4c4646500cd0" />
 
-**Prototype & Testing Sessions**
+## **Prototype & Testing Sessions**
 
 The minimum viable product (MVP) was built around three core features. 
 
@@ -67,6 +68,8 @@ We ran 9 testing sessions in 3 stages using different prototype versions. Two pa
 Real-world testing suggested the iterations worked. One participant stopped because of the colourful design and an already full board, the other while waiting for her food. Neither knew what it was straight away, but both worked it out from the existing drawings. Both found the move into live drawing clear, and she would use it again because she is “not doing anything while I’m waiting for my food”. Both wanted to know more about their partner, such as a short chat. However, with only two real-world sessions, so we cannot yet say how often live drawing would happen by chance. Next steps include a longer deployment, an opt-in short chat after each drawing and automated content screening.  
 <img width="504" height="283.5" alt="image14" src="https://github.com/user-attachments/assets/4f6b15e0-5df4-4520-925c-5d253a2ce528" />
 <img width="504" height="283.5" alt="image15" src="https://github.com/user-attachments/assets/36a56564-3a76-426e-affd-77f4d241189e" />
+
+## Team Member Contributions
 
 | Team Member | Contributions |
 | :---- | :---- |
