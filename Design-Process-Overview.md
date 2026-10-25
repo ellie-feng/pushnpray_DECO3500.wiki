@@ -1,5 +1,3 @@
-# Design Process Overview
-
 ## **Summary**
 
 Our domain is serendipitous connections on campus. We designed two drawing tablets at campus waiting spots, a printer and a microwave, that give strangers a low-stakes way to connect by chance, in two modes: 
